@@ -1,0 +1,97 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Merienda;
+}
+
+.navbar-brand,.nav-link{
+    transition: 0.7s ease;
+    color: brown;
+}
+
+.nav-link:hover{
+    color: black;
+}
+
+.navbar-brand:hover{
+    color: darkred;
+}
+
+.image-container img{
+    width: 100%;
+}
+
+.overlay-text{
+    top: 40%;
+    text-align: center;
+}
+
+.btn{
+    background-color: brown;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn:hover{
+    background-color: darkred;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.card{
+    background-color: #E6F7FF;
+    border: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.card:hover{
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transform: translateY(-8px);
+    cursor: pointer;
+}
+
+.card img{
+    height: 350px;
+    object-fit: cover;
+}
+
+.list-group-item{
+    background-color: #F0FFFF;
+}
+
+.best-heading{
+    font-size: 33px;
+}
+
+.product img{
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+.review-card-custom{
+    background: #E6F7FF;
+    width: 220px;
+    padding: 15px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    margin: auto;
+}
+
+.review-img{
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.category-heading, .best-heading, .contact-heading, .review-heading{
+    font-size: 33px;
+}
